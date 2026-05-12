@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+    <header>
+        <div>
+            <h1>Task Manager</h1>
+            <p>Minimalist full-stack task tracker with urgent task support.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="card form-card">
+            <h2>Create a task</h2>
+            <form id="taskForm">
+                <label>
+                    Title
+                    <input id="title" type="text" required maxlength="100" placeholder="Finish report"/>
+                </label>
+                <label>
+                    Description
+                    <textarea id="description" rows="3" maxlength="250" placeholder="Add notes and context"></textarea>
+                </label>
+                <label>
+                    Due date
+                    <input id="dueDate" type="date" />
+                </label>
+                <label class="checkbox-label">
+                    <input id="urgent" type="checkbox" />
+                    Mark as urgent
+                </label>
+                <button type="submit">Add task</button>
+            </form>
+        </section>
+
+        <section class="card tasks-card">
+            <div class="tasks-header">
+                <h2>Tasks</h2>
+                <span id="taskCount">0 tasks</span>
+            </div>
+            <div id="taskList" class="task-list"></div>
+        </section>
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
